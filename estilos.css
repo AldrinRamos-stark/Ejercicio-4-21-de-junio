@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #7C2D12;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 20px;
+}
+.cabecera-aduana{
+    background-color: #EA580C;
+    text-align: center;
+    color: #FFFFFF;
+    padding: 18px 0;
+    margin-bottom: 40px;
+}
+.bloque-exportacion{
+    margin-top: 40px;
+}
+.ficha-tecnica{
+    width: 100%;
+    background-color: #451A03;
+    color: #FEF08A;
+    padding: 22px;
+    border: 3px solid #9A3412;
+}
+.metadato-lote code{
+    background-color: #000000;
+    color: #FDBA74;
+    font-weight: bold;
+    padding: 4px;
+}
